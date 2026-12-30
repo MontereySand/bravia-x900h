@@ -29,4 +29,6 @@ Already ran CleanMyTV? Keep your setup. You don’t need to run cleanup again. C
 
 > Read AGENTS.md and FINDINGS.md. I already ran CleanMyTV. Tell me what applies to my Sony model and firmware, what’s still unknown, and how I’d undo the first change you recommend. Stop before connecting or changing anything.
 
-[Verification and reporting](docs/verification.md) · [Licenses and credits](THIRD_PARTY.md)
+[Verification and reporting](docs/verification.md)
+
+Original project work is [MIT](LICENSE) unless otherwise noted. The Slot-derived shelf frontend is GPLv3 and the mGBA core is MPL-2.0. See [third-party licenses and credits](THIRD_PARTY.md).
