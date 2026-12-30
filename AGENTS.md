@@ -1,0 +1,7 @@
+# Work on this Sony guide
+
+- Start with [README](README.md), then [findings for the exact model and firmware](FINDINGS.md). For an approved Home change read the [handoff and switch-back](docs/after-cleanmytv.md) together. Record evidence in the format in [verification](docs/verification.md).
+- Default to documentation, source and disposable-emulator work. A connected TV, installed app or provisioned CleanMyTV copy is not authorization. No discovery scans, package writes, installs, grants, Accessibility changes, app removals, restarts or resets without approval for that exact device and action. Stop before any reset or data-loss warning.
+- Preserve the old Home, app data and the way back to Settings. Use stock Sony controls and the reader’s existing CleanMyTV workflow before inventing new tooling. Do not assume a matching board, a saved role or Android’s resolver proves physical HOME, INPUT or HELP behavior.
+- Scope a check to the changed code and its callers. Test Home changes on a disposable TV guest before proposing a live check. Label source review, emulator, installed/readback and physical observations separately. Never copy a pass between models or builds.
+- Don’t commit keys, serial numbers, addresses, logs, account data, private device snapshots, ROMs, BIOS, saves or library archives. Use fixtures and neutral art. Preserve the package and signature boundaries between Home, shelf and Remote. Keep terms in [THIRD_PARTY.md](THIRD_PARTY.md) accurate for files that ship.

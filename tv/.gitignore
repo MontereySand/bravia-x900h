@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+.cxx/
+build/
+local.properties
+__pycache__/
+*.apk
+*.aab
+*.jks
+*.keystore
+library.zip

@@ -1,0 +1,10 @@
+# Credits and licenses
+
+The [root MIT license](LICENSE) covers eligible original material. The paths below retain their own terms. This project is independent of Sony and the named upstream projects.
+
+- **Home** starts from [CleanYourTV, revision `e48b61303a96f5b1af30b9b879355d3d8863c72a`](https://github.com/Gathin23/cleanyourtv/tree/e48b61303a96f5b1af30b9b879355d3d8863c72a), MIT, © 2026 Gathin. Its code and applicable font, icon and wrapper notices are in [`home/`](home/). The fork changes layout, clock, focus and transitions, artwork handling and package identity. It does not bundle the upstream desktop maintenance scripts.
+- **CleanMyTV** is a separate [upstream desktop project](https://github.com/wingedpanther/cleanmytv), referenced for its existing installation and launcher selection workflow, not copied into this repository.
+- **Handheld frontend** adapts [Slot v1.16.0, revision `8fbc6084ece5bc9b4b18a0fb6ef423df21606f49`](https://github.com/slot-cfw/slot/tree/8fbc6084ece5bc9b4b18a0fb6ef423df21606f49), by Brandon T. Kowalski and contributors, under GPLv3. The modified sources and build scripts are under [`tv/game/`](tv/game/). Read [its bundled notices](tv/game/src/main/assets/licenses/NOTICE.txt) for other components.
+- **Native core** uses [mGBA, revision `0756cfb071bf1031b60777cfa02efa360a015c32`](https://github.com/libretro/mgba/tree/0756cfb071bf1031b60777cfa02efa360a015c32), MPL-2.0, by Jeffrey Pfau and contributors. The build instructions pin and verify the source archive, and the CMake file applies the native modifications. libretro/RetroArch and inih notices are in the game’s license directory. The Gradle wrappers retain their distribution notices.
+
+No APK releases are included. If distributing binaries, comply with the applicable terms, including making matching GPLv3 corresponding source and MPL-covered source and modifications available as required. No ROMs, BIOS, games, household art or private data are provided. Third-party names identify devices or projects; they do not imply endorsement or permission to redistribute their artwork.

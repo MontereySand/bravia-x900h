@@ -1,0 +1,3 @@
+<resources>
+    <string name="description">Return Home when the same TV app screen reappears after at least 15 minutes in standby, or forward Apps to the Game Boy player. Choose either option in TV Remote. No screen content, key history or network access.</string>
+</resources>

@@ -1,0 +1,34 @@
+Handheld player
+
+The handheld frontend is distributed under the GNU General Public License,
+version 3 (slot-gpl3.txt), without warranty. Third-party components retain
+their respective notices and terms below. No games or BIOS are included.
+
+Slot v1.16.0 — Brandon T. Kowalski and contributors — GPLv3
+https://github.com/slot-cfw/slot/tree/8fbc6084ece5bc9b4b18a0fb6ef423df21606f49
+TV adaptations of the slot-ui shelf, cartridge composition and motion,
+colour tables and menu; new geometric artwork and controls. This build uses
+Android's system typeface, not Slot's bundled font.
+
+mGBA 0.11 development — Jeffrey Pfau and contributors — MPL-2.0 (mgba.txt)
+https://github.com/libretro/mgba/tree/0756cfb071bf1031b60777cfa02efa360a015c32
+Source: https://codeload.github.com/libretro/mgba/tar.gz/0756cfb071bf1031b60777cfa02efa360a015c32
+SHA-256: c4364e8f998c265d6af75362185ffb55cd2903aa2b951d86e2bee8b0d21034f8
+From tv/, run python3 game/prepare_source.py PATH_TO_DOWNLOAD. The file
+list is game/upstream/mgba.files. Only the static libretro core is linked.
+All changes to these sources are in game/src/main/cpp/CMakeLists.txt:
+pin the revision in version.cmake; in libretro.c keep battery saves separate
+from snapshots, flush the MBC3 clock on read and drain queued audio at its
+original rate before changing the converter rate.
+libretro.h and retro_inline.h — The RetroArch team (libretro.txt).
+inih — Ben Hoyt, New BSD license (inih.txt).
+
+Debug diagnostics only: Orbit Dock GB, GBC and GBA control and save probes.
+With ANDROID_HOME set and NDK 28.2.13676358 installed, from tv/ run
+python3 game/probe/make.py. Source: game/probe/make.py and game/probe/orbit.c.
+
+Anyone distributing builds must provide the frontend's complete corresponding
+source under GPLv3 and make the MPL-2.0 source available, including the pinned
+mGBA revision, source list, preparation and patching scripts, build files and
+any changes for that build. Keep these notices and license texts. See the
+companion build instructions.
